@@ -2,7 +2,7 @@
 
 A fast-paced multiplayer reactor-decoding game for 2–6 players. No login — join with a
 short room code from any phone or laptop.
-<img width="941" height="1672" alt="PULSE PROTOCOL Reactor Rush image visuals" src="https://github.com/user-attachments/assets/e35e0c99-1333-4742-81e0-a4addd50d5e7" />
+<img width="800" height="1000" alt="PULSE PROTOCOL Reactor Rush image visuals" src="https://github.com/user-attachments/assets/e35e0c99-1333-4742-81e0-a4addd50d5e7" />
 
 
 **Stack:** Next.js 14 (App Router) + TypeScript + Tailwind CSS + Supabase (Postgres +
@@ -89,3 +89,4 @@ src/hooks/                  Supabase Realtime sync, heartbeat, advance-loop poll
 src/lib/                    types, scoring/sequence logic, Supabase clients
 supabase/schema.sql         tables + RLS policies + Realtime publication
 ```
+Multiplayer cyberpunk reactor game built for the Handshake AI Skill Studio Challenge, featuring real-time gameplay, room-based matchmaking, and competitive challenges.
